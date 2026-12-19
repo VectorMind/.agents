@@ -1,3 +1,18 @@
+# .agents (retired)
+
+Retired on 2026-12-19. Do not add dependencies or skills here, and do not call its environment from other projects. The repository is kept as a record.
+
+| Former use | Use now |
+| --- | --- |
+| Shared Python environment | Each repository declares its own dependencies and runs them with `uv` |
+| One-off library | `uv run --no-project --with <package> python <script>` |
+| `document-ingest` skill | `knowledge_base/extraction.md` in `private-documents`, and the `even` command of `evidence-engine` |
+| `tables-reports` skill | The dependencies of the repository that produces the report |
+
+The text below describes the former design.
+
+---
+
 # .agents
 
 Central registry for reusable agent skills and the CLI tooling they depend on.
